@@ -164,7 +164,7 @@ git clone https://github.com/Harshith029/turing-captcha.git
 ### Step 2 — Navigate into the project folder
 
 ```bash
-cd social-engineering-lab
+cd turing-captcha
 ```
 
 ### Step 3 — Check Python is installed
