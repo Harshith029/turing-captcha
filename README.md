@@ -211,26 +211,6 @@ Answering in under 2 seconds gets flagged as not reading the prompt.
 
 ---
 
-## How to Extend This Project
-
-```
-Add a new CAPTCHA challenge type:
-    1. Add a class to captcha/challenges.py
-    2. Implement: generate(), render(), verify(), explanation()
-    3. Add it to CHALLENGES list in captcha/gate.py
-
-Add a smarter phishing bot:
-    1. Add a new class to turing/actors.py
-    2. Implement: respond(message)
-    3. Pass it to Relay() in turing/relay.py
-
-Connect to a real LLM (e.g. GPT, Claude API):
-    1. Replace PhishingBot.respond() with an API call
-    2. The rest of the system remains unchanged
-```
-
----
-
 ## References
 
 - Turing, A. M. (1950). Computing Machinery and Intelligence. *Mind*, 59(236), 433-460.
