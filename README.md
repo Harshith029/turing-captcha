@@ -98,7 +98,7 @@ Wrong answers raise your personal threat score.
 ### Project Structure
 
 ```
-social-engineering-lab/
+turing-capcha/
 |
 +-- main.py                    Entry point and main menu
 |
